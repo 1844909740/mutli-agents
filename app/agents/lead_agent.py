@@ -17,6 +17,7 @@ from app.agents.zip_file_agent import zip_file_agent
 from app.models.LLM_model import ModelInstances
 from app.prompt.lead_prompt import lead_prompt
 from app.agents.send_email_agent import send_email_agent
+from app.agents.rag_analysis_agent import rag_analysis_agent
 
 
 lead_agent = Agent(
@@ -29,6 +30,7 @@ lead_agent = Agent(
                 summary_html_agent,
                 html_report_agent,
                 zip_file_agent,
-                send_email_agent
+                send_email_agent,
+                rag_analysis_agent,
             ],
         )

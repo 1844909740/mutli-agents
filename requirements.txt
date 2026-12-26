@@ -1,0 +1,15 @@
+# Backend
+fastapi==0.111.0
+uvicorn==0.44.0
+pydantic==2.12.5
+pydantic-settings==2.13.1
+PyYAML==6.0.1
+sqlalchemy==2.0.44
+pymysql==1.1.0
+scikit-learn==1.6.1
+numpy>=1.24.0
+strands-agents>=1.39.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+certifi>=2024.0.0
+python-multipart>=0.0.9
